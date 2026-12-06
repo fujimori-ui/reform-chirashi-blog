@@ -35,6 +35,8 @@ h1{font-size:clamp(40px,8.4vw,92px);line-height:1.12;margin:0 0 14px;font-weight
 h1 span{color:var(--r)}
 .sokujitsu{font-size:clamp(18px,3vw,28px);font-weight:900;margin:0 0 6px}
 .note{color:var(--r);font-weight:700;margin:0 0 18px;font-size:clamp(15px,2.2vw,19px)}
+.jusho{display:flex;align-items:center;gap:8px;width:fit-content;max-width:100%;background:#fff;border:2px solid var(--g);border-radius:14px;padding:6px 16px 6px 10px;margin:0 0 12px;font-weight:900;font-size:clamp(15px,2.2vw,20px);line-height:1.4;color:var(--ink)}
+.jusho svg{flex:none;width:30px;height:30px}.jusho b{display:block;font-size:.78em;color:var(--gd)}
 .shacho{position:relative;text-align:center}
 .shacho img{width:min(330px,80%);display:block;margin:auto}
 .fuki{position:relative;background:#fff;border:2px solid var(--ink);border-radius:26px;padding:12px 16px;font-size:15px;line-height:1.6;margin:0 auto 10px;width:fit-content;font-weight:700}
@@ -120,6 +122,7 @@ footer img{height:46px;width:auto;background:#fff;border-radius:8px;padding:6px 
 .hero h1 span{display:inline-block;animation:charpop 1s 1.2s ease-in-out 2}
 .hero .sokujitsu{animation:pop .7s .75s both}
 .hero .note{animation:up .6s .95s both}
+.hero .jusho{animation:up .6s .85s both}
 .hero .cta{animation:up .6s 1.15s both}
 .btn{position:relative;overflow:hidden}
 .btn:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 4.5s 2s infinite}
@@ -158,6 +161,7 @@ header{transition:box-shadow .3s}header.sc{box-shadow:0 4px 14px rgba(0,0,0,.14)
 <div class="txt"><p class="badge"><i>地域<br>密着</i><span>おかげさまで<em>創業22年！</em><br>住まいの町医者「<strong>はるとも</strong>」です！</span></p>
 <h1>お<span>家</span>のことは<br><span>全て</span>お任せ！</h1>
 <p class="sokujitsu">「地域密着！地元の会社にお任せを！」</p>
+<p class="jusho"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#e60012" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.800 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.700" fill="#fff"/></svg><span><b>地元・奈良市の会社です（鼓阪小学校近く）</b>〒630-8211 奈良市雑司町１８３</span></p>
 <p class="note">※お家のことなら とにかく何でも相談を！<br>（雨漏り・水漏れ・簡易な修繕 何でも対応）</p>
 <div class="cta"><a class="btn tel" href="tel:0742201810"><span>今すぐお電話を！ 見積り・相談無料</span><b>0742-20-1810</b></a>
 <a class="btn line" href="https://lin.ee/58SaUZI" target="_blank" rel="noopener">LINEで相談する</a></div></div>
