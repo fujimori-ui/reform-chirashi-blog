@@ -1,0 +1,31 @@
+name: upload-harutomo
+
+# harutomo-reform.com のトップページ(site_harutomo/ 直下のファイル)を
+# エックスサーバー /harutomo-reform.com/public_html へアップロードする。
+# 公開サイトを書き換えるので自動起動はしない。手動実行(workflow_dispatch)のみ。
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: upload-harutomo
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: エックスサーバーへアップロードする
+        env:
+          FTP_HOST: sv17104.xserver.jp
+          FTP_USER: jibulabo2026
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_TARGET_DIR: /harutomo-reform.com/public_html
+          LOCAL_DIR: site_harutomo
+        run: python upload_ai.py

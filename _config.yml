@@ -14,6 +14,7 @@ exclude:
   - README.md
   - site_ai
   - site_top
+  - site_harutomo
   - upload_ai.py
   - illust_catalog.json
   - generate_article.py
